@@ -14,30 +14,32 @@ The following are the features:
 - [Render File](#renderFile)
 
 
-<a name="renderFile"></a>Render a file
-    ```
-    import { renderFile } from "./renderFile.js";
+### <a name="renderFile"></a>Render a file
 
-    const res = await renderFile(
-        "./templates/user.tpl", 
-        { name: "aniket", platform: "express gen" }
+```
+import { renderFile } from "./renderFile.js";
+
+const res = await renderFile(
+    "./templates/user.tpl", 
+    { name: "aniket", platform: "express gen" }
     
-    )
-    console.log(res);
+)
+console.log(res);
 
-    ```
+```
 
-    user.tpl
-    ```
-    Hello {{ name | uppercase }},
-    Welcome to {{ platform | camelCase }}
-    ```
+user.tpl
 
-    Output
-    ```
-    Hello ANIKET,
-    Welcome to expressGen
-    ```
+```
+Hello {{ name | uppercase }},
+Welcome to {{ platform | camelCase }}
+```
+
+Output
+```
+Hello ANIKET,
+Welcome to expressGen
+```
 
 ## My learnings
 This project helped me to learn core library features of `Node.js`.
